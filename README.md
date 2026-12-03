@@ -1,6 +1,6 @@
 <h1 align="center">Deeksha M S</h1>
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Student;Aspiring+AI+Engineer;Software+Developer;Competitive+Programmer;MERN+Stack+Developer"; />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Student;Aspiring+AI+Engineer;Aspiring+Software+Developer;Competitive+Programmer;MERN+Stack+Developer"; />
 </p>
 <h3 align="center">AI & Data Science Student | Aspiring AI Engineer | Software Developer</h3>
 <p align="center">
