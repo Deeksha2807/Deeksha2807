@@ -6,7 +6,7 @@
 <p align="center">
 🎓 B.Tech Artificial Intelligence & Data Science <br>
 🏫 KIT - Kalaignarkarunanidhi Institute of Technology <br>
-🏆 CGPA: 9.0/10
+🏆 CGPA: 8.71/10
 📍 Coimbatore, Tamil Nadu, India
 </p>
 
